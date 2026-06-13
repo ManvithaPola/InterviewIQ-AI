@@ -1,0 +1,18 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/interviewiq.db
+backend/Interview_Report.pdf
+backend/uploads/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# Misc
+*.pyc
+.DS_Store
